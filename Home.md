@@ -1,7 +1,5 @@
 # 📚 EduSync Documentation Wiki
 
-## 🏠 Home
-
 Welcome to the **EduSync Wiki** – your comprehensive guide to understanding, installing, and using the EduSync Streamlined Student Administration Platform.
 
 ---
