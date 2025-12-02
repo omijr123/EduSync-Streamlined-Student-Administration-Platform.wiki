@@ -544,14 +544,6 @@ class UserTest extends TestCase
 
 ---
 
-## 📞 Support & Contact
-
-### Getting Help
-- **Documentation**: This wiki
-- **Issues**: GitHub Issues
-- **Email**: support@edusync.example.com
-- **Forum**: Community discussions
-
 ### Development Team
 - Project Lead: [Jablay Noor Rahman]
 - Database Architect: [Jablay Noor rahman]
@@ -560,9 +552,9 @@ class UserTest extends TestCase
 
 ### Academic Context
 - **Course**: Database Management Systems Lab (ICE-2108)
-- **Institution**: [Your University]
+- **Institution**: [Bangladesh University of Professionals]
 - **Semester**: 2nd Year, 2nd Semester
-- **Academic Year**: [Year]
+- **Academic Year**: [2024]
 
 ---
 
